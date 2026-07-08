@@ -44,4 +44,4 @@ This presentation covers the fundamentals of phishing attacks, including:
 - **Organization:** CodeAlpha
 - **Domain:** Cyber Security
 - **Task:** Task 2 — Phishing Awareness Training
--
+
