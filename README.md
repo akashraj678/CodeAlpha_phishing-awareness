@@ -1,4 +1,3 @@
-
 Phishing Awareness Training
 
 A presentation built for the CodeAlpha Cyber Security Internship - Task 2, designed to educate people on recognizing and avoiding phishing attacks.
