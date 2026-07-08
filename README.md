@@ -1,8 +1,8 @@
-Phishing Awareness Training#
+#Phishing Awareness Training#
 
 A presentation built for the CodeAlpha Cyber Security Internship - Task 2, designed to educate people on recognizing and avoiding phishing attacks.
 
-📌 Description##
+##📌 Description
 
 This presentation covers the fundamentals of phishing attacks, including:
 
@@ -13,7 +13,7 @@ How to spot a phishing email and a fake website, with real-world examples
 Best practices to stay safe online
 An interactive quiz to reinforce learning
 
-🛠 Tools Used##
+##🛠 Tools Used##
 
 Microsoft PowerPoint (.pptx)
 Google Forms (for the interactive quiz)
@@ -22,14 +22,14 @@ Google Forms (for the interactive quiz)
 Phishing_Awareness_Training.pptx — the full editable presentation
 Phishing_Awareness_Training.pdf — PDF version for quick preview (viewable directly on GitHub)
 
-Key Takeaways Covered##
+##Key Takeaways Covered##
 
 Phishing relies on deception and urgency — always pause before acting
 Verify sender addresses, links, and requests independently
 Enable Multi-Factor Authentication (MFA) wherever possible
 When in doubt, don't click — report suspicious messages to IT/security teams
 
-🎓 What I Learned##
+##🎓 What I Learned##
 
 How phishing attacks are designed to exploit human psychology rather than just technical vulnerabilities
 Practical methods to identify fake emails and fraudulent websites
