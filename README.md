@@ -1,39 +1,47 @@
-#Phishing Awareness Training
+# Phishing Awareness Training
 
-A presentation built for the CodeAlpha Cyber Security Internship - Task 2, designed to educate people on recognizing and avoiding phishing attacks.
+A cybersecurity awareness presentation built for the **CodeAlpha Cyber Security Internship — Task 2**. This project is designed to help employees, students, and general users recognize, understand, and avoid phishing attacks.
 
-##📌 Description
+## 📌 Description
 
 This presentation covers the fundamentals of phishing attacks, including:
 
-What phishing is and what attackers aim to steal
-Different types of phishing (email phishing, spear phishing, smishing/vishing, clone websites)
-Social engineering tactics used to manipulate victims (urgency, authority, fear, curiosity)
-How to spot a phishing email and a fake website, with real-world examples
-Best practices to stay safe online
-An interactive quiz to reinforce learning
+- What phishing is and what attackers aim to steal
+- Different types of phishing: email phishing, spear phishing, smishing/vishing, and clone websites
+- Social engineering tactics used to manipulate victims (urgency, authority, fear, curiosity)
+- How to spot a phishing email or fake website, with real-world examples
+- Best practices for staying safe online
+- An interactive quiz to reinforce learning
 
-##🛠 Tools Used
+## 🛠 Tools Used
 
-Microsoft PowerPoint (.pptx)
-Google Forms (for the interactive quiz)
+- **Microsoft PowerPoint** (.pptx) — presentation design
+- **Google Forms** — interactive quiz
 
-##📂 Contents
+## 📂 Contents
 
-Phishing_Awareness_Training.pptx — the full editable presentation
-Phishing_Awareness_Training.pdf — PDF version for quick preview (viewable directly on GitHub)
+| File | Description |
+|------|--------------|
+| `Phishing_Awareness_Training.pptx` | Full editable presentation |
+| `Phishing_Awareness_Training.pdf` | PDF version for quick preview (viewable directly on GitHub) |
 
-##Key Takeaways Covered
+## ✅ Key Takeaways
 
-Phishing relies on deception and urgency — always pause before acting
-Verify sender addresses, links, and requests independently
-Enable Multi-Factor Authentication (MFA) wherever possible
-When in doubt, don't click — report suspicious messages to IT/security teams
+- Phishing relies on deception and urgency — always pause before acting
+- Verify sender addresses, links, and requests independently
+- Enable Multi-Factor Authentication (MFA) wherever possible
+- When in doubt, don't click — report suspicious messages to your IT/security team
 
-##🎓 What I Learned
+## 🎓 What I Learned
 
-How phishing attacks are designed to exploit human psychology rather than just technical vulnerabilities
-Practical methods to identify fake emails and fraudulent websites
-The importance of awareness training in preventing real-world cyber attacks
-How to build engaging, educational security content
-Internship: CodeAlpha - Cyber Security Domain Task: Task 2 - Phishing Awareness Training
+- How phishing attacks are designed to exploit human psychology, not just technical vulnerabilities
+- Practical methods for identifying fake emails and fraudulent websites
+- The importance of awareness training in preventing real-world cyberattacks
+- How to build engaging, educational security content
+
+## 🧾 Internship Details
+
+- **Organization:** CodeAlpha
+- **Domain:** Cyber Security
+- **Task:** Task 2 — Phishing Awareness Training
+-
